@@ -1,0 +1,6 @@
+pricing
+pricing.exe
+results.csv
+*.o
+build/
+.idea/
